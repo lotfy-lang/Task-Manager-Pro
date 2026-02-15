@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    /* Basic Options */
+    "target": "ES2019",
+    "module": "commonjs",
+    "rootDir": "src",
+    "outDir": "dist",
+
+    /* Strict Type-Checking */
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Module Resolution */
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+
+    /* Source Maps */
+    "sourceMap": true,
+
+    /* Performance */
+    "incremental": true
+  },
+
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
